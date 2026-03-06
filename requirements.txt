@@ -1,0 +1,7 @@
+langchain_community==0.4.1
+langchain_core==1.2.17
+langchain_groq==1.1.2
+langchain_text_splitters==1.1.1
+python-dotenv==1.2.2
+streamlit==1.55.0
+tavily_python==0.7.22
