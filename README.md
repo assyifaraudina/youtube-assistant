@@ -1,6 +1,6 @@
 # YouTube Assistant (LangChain + Groq)
 
-A Streamlit application that helps analyze and interact with YouTube content using LangChain and Groq.
+A simple Streamlit web app that lets you ask questions about YouTube videos using LangChain and the Groq LLM.
 
 ## Features
 
@@ -11,16 +11,21 @@ A Streamlit application that helps analyze and interact with YouTube content usi
 
 ---
 
-# Installation
+# Installation & Setup
 
 ## 1. Clone the repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/youtube-assistant.git
+git clone https://github.com/assyifaraudina/youtube-assistant.git
+```
+
+## 2. Enter directory
+
+```
 cd youtube-assistant
 ```
 
-## 2. Create a virtual environment
+## 3. Create a virtual environment
 
 ```
 python -m venv venv
@@ -42,7 +47,7 @@ source venv/bin/activate
 
 ---
 
-## 3. Install dependencies
+## 4. Install dependencies
 
 ```
 pip install -r requirements.txt
@@ -50,9 +55,9 @@ pip install -r requirements.txt
 
 ---
 
-## 4. Setup environment variables
+## 5. Setup environment variables
 
-Create a `.env` file in the root folder.
+Create a `.env` file in the root folder, or rename the .env.example into .env and fill the Groq & Tavily API credentials.
 
 Example:
 
@@ -64,7 +69,7 @@ You can get an API key from Groq.
 
 ---
 
-## 5. Run the Streamlit app
+## 6. Run the Streamlit app
 
 ```
 streamlit run main.py
@@ -72,25 +77,10 @@ streamlit run main.py
 
 ---
 
-# Project Structure
-
-```
-youtube-assistant/
-│
-├── main.py
-├── langchain_helper.py
-├── memory_store.json
-├── requirements.txt
-├── README.md
-└── .env
-```
-
----
-
 # Notes
 
 * The `.env` file is not included in the repository for security.
-* Make sure to add your Groq API key before running the app.
+* Make sure to add your Groq API & Tavily API key before running the app.
 
 ---
 
